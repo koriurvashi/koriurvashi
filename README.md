@@ -107,7 +107,7 @@ Each project is written as a business case: the question, the approach, what I f
 `n8n` `Llama 3.3` `Groq` `PostgreSQL`
 
 ### 🧵 Reddit Post Analysis and Moderation Classifier
-Question:** Many NSFW posts slip past Reddit's moderation. Can a model catch them from the title alone, and does a zero-shot LLM beat a trained classifier?
+**Question: Many NSFW posts slip past Reddit's moderation. Can a model catch them from the title alone, and does a zero-shot LLM beat a trained classifier?
 **What I found:** Other features (time, author, comments, likes, awards) didn't help, so I used titles only. A TF-IDF + Random Forest reached F1 0.72; Gemini 2.0 Flash with no training reached 91% accuracy.
 `Python` `NLP` `scikit-learn` `Gemini API` `Power BI`
 `Python` `NLP` `scikit-learn` `Power BI`
